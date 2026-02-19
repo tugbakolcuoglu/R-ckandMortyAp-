@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<body class="container">
+
+    <button id="fetchButton" type="button" class="btn btn-primary" style="background-color: white; color: black; font-weight: bold;">
+        Bul
+    </button>
+
+    <button id="prevBtn" type="button" class="btn btn-secondary" style="background-color: darkred; color: white;">
+        Previous
+    </button>
+
+    <button id="nextBtn" type="button" class="btn btn-secondary" style="background-color: darkgreen; color: white;">
+        Next
+    </button>
+
+    <div class="row" id="characterContainer">
+        <img src="">
+    </div>
+
+    <div class="modal fade" id="characterModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalTitle"></h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body text-center">
+          <img id="modalImage" src="" class="img-fluid mb-3">
+          <p id="modalStatus"></p>
+          <p id="modalSpecies"></p>
+          <p id="modalGender"></p>
+          <p id="modalOrigin"></p>
+          <p id="modalLocation"></p>
+          <p id="modalEpisodes"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
